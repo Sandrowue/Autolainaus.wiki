@@ -12,4 +12,5 @@ asetuksetDict = {
     'password': 'helenium'
         }
 ```
+
 Koodikatkelmassa on joitakin tietokantaan liittyviä asetuksia Python-sanakirjana. Kun tiedot tallennetaan levylle, **JSON** on kätevä esitystapa. Sanakirja voidaan muuntaa JSON-objektiksi `json`-kirjaston avulla.
