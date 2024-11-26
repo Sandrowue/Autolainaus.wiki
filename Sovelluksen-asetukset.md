@@ -1,0 +1,15 @@
+# Sovellusasetukset
+
+Ohjelman asetuksia ei tallenneta ohjelmakoodiin, vaan ne löytyvät erillisestä asetustiedostosta `settings.json`.
+Ohjelmaan luodaan oma lomake(sivu), jonka kautta asetukset syötetään. Ne muutetaan ohjelmallisesti Python-sanakirjaksi:
+
+´´´python
+asetuksetDict = {
+    'server': 'autolainea.raseko.fi',
+    'port': 5432,
+    'database': 'autolainaus',
+    'userName': 'postgres',
+    'password': 'helenium'
+        }
+```
+Koodikatkelmassa on joitakin tietokantaan liittyviä asetuksia Python-sanakirjana. Kun tiedot tallennetaan levylle, **JSON** on kätevä esitystapa. Sanakirja voidaan muuntaa JSON-objektiksi `json`-kirjaston avulla.
