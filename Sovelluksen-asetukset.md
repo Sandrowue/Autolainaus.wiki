@@ -19,7 +19,8 @@ Levylle kirjoittamisessa kannattaa hyödyntää `with`-rakennetta. Se huolehtii 
 
 ```py
 with open('asetukset.json', 'wt') as jsonAsetukset:
-    jsonAsetukset.write(asetuksetJson)```
+    jsonAsetukset.write(asetuksetJson)
+```
 
 
 Levylle kirjoittamisessa kannattaa hyödyntää `with`-rakennetta. Se huolehtii tiedoston sulkemisesta ja muistin vapauttamisesta.
