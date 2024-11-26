@@ -24,3 +24,5 @@ with open('asetukset.json', 'wt') as jsonAsetukset:
 
 
 Levylle kirjoittamisessa kannattaa hyödyntää `with`-rakennetta. Se huolehtii tiedoston sulkemisesta ja muistin vapauttamisesta.
+
+Komennolla `json.loads()` muunnetaan JSON-pohjainen data takaisin Python-sanakirjaan.
