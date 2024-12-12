@@ -23,4 +23,11 @@ def agent(self):
 ...
 def updateSomething(self, argument1, argument2):
 ```
-    
+Runsas välittäjäfunktioiden määritteleminen saattaa hankaloittaa koodin lukemista, jolloin `lambdan` käyttäminen vähentää tarvittavien metodien määrittelyitä:
+
+```python
+self.ui.pushButton.clicked.connect(lambda: self.updateSomething('value1', value2))
+...
+def updateSomething(self, argument1, argument2):
+```
+Edellisessä esimerkissä anonyymifunktio `lambda` toimii agenttina ja vastaanottaa signaalin lähettämän datan.   
