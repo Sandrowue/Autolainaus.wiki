@@ -8,4 +8,6 @@ self.ui.pushButton.clicked.connect(self.updateSomething('value1', 'value2'))
 ...
 def updateSomething(self. argument1, argument2)
 ```
+Edellisen esimerkin koodi johtaa virhetilanteeseen.
 
+Korjauksena voidaan käyttää joko erillistä välittäjämetodia (agent) tai anonyymifunktio `lambda`.
