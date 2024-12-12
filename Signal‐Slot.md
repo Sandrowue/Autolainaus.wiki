@@ -11,3 +11,14 @@ def updateSomething(self. argument1, argument2)
 Edellisen esimerkin koodi johtaa virhetilanteeseen.
 
 Korjauksena voidaan käyttää joko erillistä välittäjämetodia (agent) tai anonyymifunktio `lambda`.
+
+```python
+# Signaalin määritys
+self.ui.pushButton.clicked.connect(self.agent)
+...
+def agent(self):
+    self.updateSomething(argument1, argument2)
+...
+def updateSomething(self, argument1, argument2):
+```
+    
