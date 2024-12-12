@@ -4,7 +4,7 @@ Kun käyttölittymän elementtiin kohdistuu käyttäjän toiminto (event), sille
 
 ```python
 # Signaalin määritys
-self.ui.pushButton.clicked.connect(self.updateSomething('value1', 'value2'))
+self.ui.pushButton.clicked.connect(self.updateSomething('value1', value2))
 ...
 def updateSomething(self. argument1, argument2)
 ```
@@ -17,6 +17,8 @@ Korjauksena voidaan käyttää joko erillistä välittäjämetodia (agent) tai a
 self.ui.pushButton.clicked.connect(self.agent)
 ...
 def agent(self):
+    argument1 = 'value1'
+    argument2 = value2
     self.updateSomething(argument1, argument2)
 ...
 def updateSomething(self, argument1, argument2):
