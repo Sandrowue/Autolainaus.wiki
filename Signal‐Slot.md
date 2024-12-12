@@ -2,3 +2,10 @@
 
 Kun käyttölittymän elementtiin kohdistuu käyttäjän toiminto (event), sille määritellään signaali, joka käynnistää halutun metodin. Näitä metodeja kutsutaan nimellä slot. Signaalin mukaan lähetetään dataa, jonka määrä vaihtelee elementin ja tapahtuman mukaan. Tästä syystä signaali ei voi käynistää suoraan metodia, jolle on määritelty argumentteja. Seurauksena on argumenttien määrää koskeva virheilmoitus.
 
+```python
+# Signaalin määritys
+self.ui.pushButton.clicked.connect(self.updateSomething('value1', 'value2'))
+...
+def updateSomething(self. argument1, argument2)
+```
+
