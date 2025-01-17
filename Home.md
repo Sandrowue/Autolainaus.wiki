@@ -13,4 +13,4 @@ Visual Studio Code -laajennus **Qt for Python** mahdollistaa `.ui`-tiedostojen a
     3.Tallenna ui-tiedosto QtDesignerissa uudelleen. Varmista, että tallennukansio on VSCodeessa projektin juurikansio.
     4.Kuittaa laajennuksen ilmoitusikkuna OK-painikkeella.
 
-Jos _ui.py-tiedostoa ei muodostu, sen voi myös tehdä komentoriviltä pyside6-uic tiedosto.ui  -o tiedosto_ui.py, jossa tiedosto on QtDesignerin käyttöliittymätiedoston nimi.
+Jos `_ui.py`-tiedostoa ei muodostu, sen voi myös tehdä komentoriviltä `pyside6-uic tiedosto.ui  -o tiedosto_ui.py`, jossa `tiedosto` on QtDesignerin käyttöliittymätiedoston nimi.
