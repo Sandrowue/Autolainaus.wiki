@@ -19,3 +19,8 @@ Jos `_ui.py`-tiedostoa ei muodostu, sen voi myös tehdä komentoriviltä `pyside
 Ohjelmisto hyödyntää PostgreSQL-tietokantapalvelinta. Siinä on kaksi erillistä sovellusta:
 ![firefox_tEdilMFU4H](https://github.com/user-attachments/assets/c27795db-5f20-455a-a14d-16d6aa7ed706)
 
+
+    1.Opiskelijan sovellus, joka mahdollistaa ainoastaa auton lainaamisen ja palauttamisen. Sen pääikkunan sisältö on määritelty tiedostossa lending.ui. Python kielelle käännetty tiedosto on lending_ui.py ja varsinainen ohjelmatiedosto lending.py
+    2.Opettajan sovellus, joka mahdollistaa uusien opiskelijoiden ja autojen rekisteröinnin. Pääikkuna on administrative.ui. Python kielelle käännetty tiedosto on administrative_ui.py ja varsinainen ohjelmatiedosto administrative.py
+
+
