@@ -14,3 +14,8 @@ Visual Studio Code -laajennus **Qt for Python** mahdollistaa `.ui`-tiedostojen a
     4.Kuittaa laajennuksen ilmoitusikkuna OK-painikkeella.
 
 Jos `_ui.py`-tiedostoa ei muodostu, sen voi myös tehdä komentoriviltä `pyside6-uic tiedosto.ui  -o tiedosto_ui.py`, jossa `tiedosto` on QtDesignerin käyttöliittymätiedoston nimi.
+
+# Sovelluksen moduulirakenne
+Ohjelmisto hyödyntää PostgreSQL-tietokantapalvelinta. Siinä on kaksi erillistä sovellusta:
+![firefox_tEdilMFU4H](https://github.com/user-attachments/assets/c27795db-5f20-455a-a14d-16d6aa7ed706)
+
