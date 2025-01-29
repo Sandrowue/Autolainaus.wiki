@@ -1,2 +1,5 @@
 # Sovelluksen testaaminen
 Testit on sijoitettu omaan kansioon `tests`. Silloin, kun testit sijaitsevat muualla kun juurikansiossa, testikansioon luodaan `__init__.py`-tiedosto, jotta Python-tulkki löytää tiedostot. Projektissa käytetään testaamiseen **pytest**- kirjaston työkaluja. Testausympäristön on määriteltävä ennen testien kirjoittamista. Jos määritystä ei kysytä automaattisesti, annetaan komento `ctrl + shift + P` `Python: Configure Tests`. Testauskirjastoksi valitaan `Pytest` ja testaushakemistoksi `tests`-kansio. Joskus saatetaan joutua asentamaan testauskirjasto uudelleen. Se tapahtuu kommennolla `pip install pytest`.
+
+## Testien kirjoittaminen
+Testiä varten luodaan Python-tiedosto. Esim. kun testataan moduulin `cipher.py` toimintoja luodaan tiedosto `test_cipher.py`. Testitiedostojen pitää alkaa `test_`-alkuliitteellä (prefix). Yksikkötestit (unit test) ovat funktioida, joiden nimi alkaa myös `test_`-alkuliitteellä. Seuraavassa esimerkissä on `cipher.py` -moduulin testejä.
